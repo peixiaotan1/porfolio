@@ -78,38 +78,88 @@ export const assets = {
 
 export const workData = [
     {
-        title: 'Meeting Scheduler',
-        description: 'Full-stack Web App',
-        bgImage: '/work-1.png',
+        title: 'GitHub Issue Investigator',
+        description: 'A small web app that lets an LLM read a GitHub issue and gather repo context without writing anything.',
+        tech: ['Next.js', 'TypeScript', 'React', 'AI SDK', 'OpenAI', 'NextAuth', 'Octokit', 'Zod', 'Docker', 'Render'],
+        highlights: [
+            'The interesting bit is the tool layer: issue reads, comments, file reads, repo metadata, and code search.',
+            'I also added boring checks around schema shape and source links so the output is easier to trust.'
+        ],
+        links: [
+            { href: 'https://issue-investigator-dev.onrender.com/' }
+        ]
     },
     {
-        title: 'Energy Management App',
-        description: 'React Native Mobile App',
-        bgImage: '/work-2.png',
+        title: 'Unix Shell Implementation',
+        description: 'A little Unix shell. Mostly an excuse to get closer to fork(), exec(), pipes, and signals.',
+        tech: ['C', 'Linux', 'POSIX APIs'],
+        highlights: [
+            'It runs foreground and background jobs with fork(), exec(), and wait().',
+            'It also handles pipelines, redirection, and basic signal behavior.'
+        ],
+        links: []
     },
     {
-        title: 'Essay Blog Platform',
-        description: 'React & Node.js',
-        bgImage: '/work-3.png',
+        title: 'Real-Time Multi-Room Chat Application',
+        description: 'A class project chat app with a C++ backend, rooms, sockets, and a real database.',
+        tech: ['C++', 'React', 'PostgreSQL', 'Docker', 'Boost.Asio', 'WebSocket'],
+        highlights: [
+            'Boost.Asio handles the socket side; PostgreSQL stores the messages and account data.',
+            'The React frontend is plain, but it is enough to test the realtime room behavior.'
+        ],
+        links: [
+            { href: 'https://github.com/peixiaotan1/CS302_Final_Project' }
+        ]
     },
     {
-        title: 'LLM Digital Twin',
-        description: 'Unity & AI Research',
-        bgImage: '/work-4.png',
+        title: 'Cross-Platform Medical Image Viewer',
+        description: 'A desktop viewer for poking at DICOM files and turning slices into a 3D surface.',
+        tech: ['C++', 'Qt6', 'OpenGL', 'DCMTK', 'CMake'],
+        highlights: [
+            'DCMTK handles the medical image files; Qt6 and OpenGL handle the viewer side.',
+            'The fun part is the marching-cubes path from image slices to a renderable mesh.'
+        ],
+        links: [
+            { href: 'https://github.com/peixiaotan1/MedicalImageViewer' }
+        ]
     },
 ]
 
-export const serviceData = [
-    { icon: assets.web_icon, title: 'Web Development', description: 'Full-stack web applications using React, Node.js, and modern frameworks for responsive and interactive user experiences.', link: '' },
-    { icon: assets.mobile_icon, title: 'Mobile App Development', description: 'Cross-platform mobile applications using React Native with intuitive interfaces and seamless user experiences.', link: '' },
-    { icon: assets.ui_icon, title: 'Backend Development', description: 'Scalable RESTful APIs and server-side development using Node.js, Express.js, and various databases.', link: '' },
-    { icon: assets.graphics_icon, title: 'AI & Research', description: 'LLM applications, machine learning integration, and research projects in emerging technologies.', link: '' },
+export const paperData = [
+    {
+        title: 'Thinking While Driving: A Concurrent Framework for Real-Time, LLM-Based Adaptive Routing',
+        description: 'A paper about letting simulated agents keep moving while the LLM is still thinking about routes.',
+        links: [
+            { href: 'https://arxiv.org/abs/2512.10610' }
+        ]
+    }
 ]
 
-export const infoList = [
-    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Programming Languages', description: 'C++, C#, JavaScript, PHP, Python, SQL, HTML, CSS' },
-    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'B.S. Computer Science, University of Tennessee (GPA: 3.77/4.0)' },
-    { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Experience', description: 'Research Assistant, Mobile App Developer, Web Developer' }
+export const engineeringFocus = [
+    {
+        title: 'AI tooling & agent workflows',
+        description: 'Tool calling, structured output validation, evals, and evidence-backed developer workflows.'
+    },
+    {
+        title: 'Full-stack systems',
+        description: 'React and Next.js interfaces connected to backend APIs, auth, streaming routes, and deployment checks.'
+    },
+    {
+        title: 'C/C++ systems programming',
+        description: 'Process control, POSIX APIs, async networking, desktop rendering, and cross-platform build pipelines.'
+    },
+    {
+        title: 'Async/runtime reliability',
+        description: 'Non-blocking orchestration, real-time synchronization, deterministic checks, and production health paths.'
+    }
+];
+
+export const skillGroups = [
+    { title: 'Languages', items: ['TypeScript', 'JavaScript', 'Python', 'C', 'C++', 'C#', 'SQL'] },
+    { title: 'AI & Developer Tools', items: ['AI SDK', 'OpenAI-compatible APIs', 'Tool Calling', 'Prompt Design', 'Structured Output Validation', 'Evals', 'Octokit', 'Zod'] },
+    { title: 'Web/API', items: ['React', 'Next.js', 'Node.js', 'Flask', 'REST APIs', 'OAuth', 'NextAuth'] },
+    { title: 'Systems', items: ['Linux', 'POSIX APIs', 'Boost.Asio', 'Qt6', 'OpenGL', 'DCMTK', 'CMake'] },
+    { title: 'Infrastructure/Data', items: ['Docker', 'Render', 'GitHub Actions', 'PostgreSQL', 'MySQL', 'Microsoft Azure'] }
 ];
 
 export const toolsData = [

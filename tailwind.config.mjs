@@ -1,5 +1,5 @@
 /** @type {import('tailwindcss').Config} */
-export default {
+const config = {
   content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -8,9 +8,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        lightHover: '#fcf4ff',
-        darkHover: '#2a004a',
-        darkTheme: '#11001F',
+        lightHover: '#eef2ff',
+        darkHover: '#18181b',
+        darkTheme: '#050505',
       },
       fontFamily: {
         Outfit: ["Outfit", "sans-serif"],
@@ -28,3 +28,5 @@ export default {
   darkMode: 'selector',
   plugins: [],
 };
+
+export default config;

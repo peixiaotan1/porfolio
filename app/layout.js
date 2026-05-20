@@ -1,29 +1,14 @@
-import { Outfit, Ovo} from "next/font/google";
 import "./globals.css";
 
-const outfit = Outfit({
-  subsets: ["latin"], weight: ["400", "500", "600", "700"]
-});
-
-const ovo = Ovo({
-  subsets: ["latin"], weight: ["400"]
-});
-
-
-
 export const metadata = {
-  title: "Xiaopei Tan - Portfolio",
-  description: "Xiaopei Tan's personal portfolio showcasing frontend development skills, projects, and professional experience.",
+  title: "Xiaopei Tan",
+  description: "Project archive for AI tooling, systems software, and full-stack infrastructure.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body
-        className={`${outfit.className} ${ovo.className} antialiased leading-8 overflow-x-hidden dark:bg-darkTheme dark:text-white`}
-      >
-        {children}
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
   );
 }
