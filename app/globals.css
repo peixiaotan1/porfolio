@@ -101,22 +101,28 @@ footer {
 .classic-switch-slot {
   min-height: 7rem;
   display: flex;
+  flex-direction: column;
   align-items: flex-start;
   justify-content: flex-end;
-  padding-top: 0.35rem;
+  gap: 0.35rem;
+  padding-top: 0.1rem;
 }
 
-.plain-switch {
-  font: inherit;
-  color: #0000ee;
+.fighter-canvas {
+  display: block;
+  width: min(100%, 560px);
+  height: 176px;
   background: #ffffff;
-  border: 1px solid #808080;
-  padding: 0.15em 0.55em;
   cursor: pointer;
+  outline-offset: 3px;
 }
 
-.plain-switch:hover {
-  background: #eeeeee;
+.fighter-canvas:hover {
+  filter: contrast(1.08) saturate(1.08);
+}
+
+.fighter-canvas:focus-visible {
+  outline: 1px solid #0000ee;
 }
 
 .portrait {
@@ -402,6 +408,12 @@ footer {
     min-height: 0;
     justify-content: flex-start;
     padding: 0.2rem 0 0.7rem;
+  }
+
+  .fighter-canvas {
+    width: 100%;
+    max-width: 420px;
+    height: 132px;
   }
 
   .portrait {

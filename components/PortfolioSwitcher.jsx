@@ -3,6 +3,7 @@
 import { useCallback, useState } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
+import FighterJetCanvas from "./FighterJetCanvas";
 import {
   assets,
   engineeringFocus,
@@ -45,9 +46,7 @@ function ClassicPortfolio({ onSwitch }) {
           </div>
 
           <div className="classic-switch-slot">
-            <button type="button" className="plain-switch" onClick={onSwitch}>
-              new page
-            </button>
+            <FighterJetCanvas onActivate={onSwitch} />
           </div>
         </div>
 
