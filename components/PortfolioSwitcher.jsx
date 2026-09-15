@@ -52,7 +52,7 @@ function ClassicPortfolio({ onSwitch }) {
 
         <ul>
           <li>Computer Science, University of Tennessee, Knoxville. B.S. December 2026.</li>
-          <li>I build small tools and systems things, mostly around AI tooling, C/C++, and web backends.</li>
+          <li>I build and ship full-stack web platforms, backend plumbing, and C/C++ systems things.</li>
           {primaryLinks.map((link) => (
             <li key={link.href}>
               {link.label}: <a href={link.href}>{link.text}</a>
@@ -136,7 +136,7 @@ function ClassicPortfolio({ onSwitch }) {
       <hr />
 
       <footer>
-        <p>Last updated: May 2026.</p>
+        <p>Last updated: September 2026.</p>
       </footer>
     </main>
   );

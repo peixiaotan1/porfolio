@@ -194,8 +194,8 @@ export default function LabPortfolio({
               <h1>Xiaopei Tan</h1>
               <p>
                 CS at the University of Tennessee, Knoxville. B.S. December 2026.
-                I build AI tools, systems projects, and web backends when I want
-                to understand what is really going on.
+                I build full-stack web platforms, backend plumbing, and C/C++
+                systems projects when I want to understand what is really going on.
               </p>
             </div>
             <Image src={assets.profile_img} alt="Xiaopei Tan" className="lab-avatar" priority />

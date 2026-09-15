@@ -78,46 +78,46 @@ export const assets = {
 
 export const workData = [
     {
-        title: 'GitHub Issue Investigator',
-        description: 'A small web app that lets an LLM read a GitHub issue and gather repo context without writing anything.',
-        tech: ['Next.js', 'TypeScript', 'React', 'AI SDK', 'OpenAI', 'NextAuth', 'Octokit', 'Zod', 'Docker', 'Render'],
+        title: 'Tan Handy Memphis',
+        description: 'A bilingual (EN/中文) lead platform I built and shipped on my own for a home-renovation contractor. It is in production: marketing pages, a server-validated submission pipeline, and an admin console.',
+        tech: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle', 'Cloudflare R2'],
         highlights: [
-            'The interesting bit is the tool layer: issue reads, comments, file reads, repo metadata, and code search.',
-            'I also added boring checks around schema shape and source links so the output is easier to trust.'
+            'Notifications go out through a transactional outbox, so they commit with the lead and drain asynchronously; workers claim rows with an atomic SKIP LOCKED grab, plus capped retries and stale-claim recovery.',
+            'Job photos are processed in the browser first (HEIC transcoding, EXIF orientation baked into the pixels, metadata stripped so home GPS never leaves the device), then uploaded straight to a private R2 bucket with a presigned PUT.'
         ],
         links: [
-            { href: 'https://issue-investigator-dev.onrender.com/' }
+            { href: 'https://tanhandymemphis.com' }
+        ]
+    },
+    {
+        title: 'GitHub Issue Investigator',
+        description: 'An issue-investigation tool built on read-only Octokit queries, where every claim links back to the source it came from.',
+        tech: ['TypeScript', 'Next.js', 'AWS Lambda', 'Terraform', 'Zod', 'Octokit', 'Docker'],
+        highlights: [
+            'Streamed LLM output is validated against a Zod report schema, so malformed chunks get dropped before render and permission or rate-limit failures come back as typed results.',
+            'It runs on Lambda containers behind a response-streaming Function URL to keep SSE intact, provisioned as 12 Terraform resources and shipped through keyless GitHub Actions OIDC.'
+        ],
+        links: [
+            { href: 'https://w4p7hynbmrtpu7ruag466nfyei0qqliv.lambda-url.ap-northeast-1.on.aws/' }
         ]
     },
     {
         title: 'Unix Shell Implementation',
-        description: 'A little Unix shell. Mostly an excuse to get closer to fork(), exec(), pipes, and signals.',
-        tech: ['C', 'Linux', 'POSIX APIs'],
+        description: 'A little POSIX shell in C. Mostly an excuse to get closer to fork(), exec(), pipes, and signals.',
+        tech: ['C', 'POSIX APIs', 'Linux'],
         highlights: [
-            'It runs foreground and background jobs with fork(), exec(), and wait().',
-            'It also handles pipelines, redirection, and basic signal behavior.'
+            'Process control with fork/exec/wait, plus background job control.',
+            'Multi-stage pipelines with explicit file-descriptor wiring, I/O redirection, and signal handling.'
         ],
         links: []
     },
     {
-        title: 'Real-Time Multi-Room Chat Application',
-        description: 'A class project chat app with a C++ backend, rooms, sockets, and a real database.',
-        tech: ['C++', 'React', 'PostgreSQL', 'Docker', 'Boost.Asio', 'WebSocket'],
-        highlights: [
-            'Boost.Asio handles the socket side; PostgreSQL stores the messages and account data.',
-            'The React frontend is plain, but it is enough to test the realtime room behavior.'
-        ],
-        links: [
-            { href: 'https://github.com/peixiaotan1/CS302_Final_Project' }
-        ]
-    },
-    {
         title: 'Cross-Platform Medical Image Viewer',
-        description: 'A desktop viewer for poking at DICOM files and turning slices into a 3D surface.',
+        description: 'A desktop viewer for poking at DICOM files and turning slices into a 3D surface. Ships for Windows, macOS, and Linux.',
         tech: ['C++', 'Qt6', 'OpenGL', 'DCMTK', 'CMake'],
         highlights: [
-            'DCMTK handles the medical image files; Qt6 and OpenGL handle the viewer side.',
-            'The fun part is the marching-cubes path from image slices to a renderable mesh.'
+            'A DCMTK parsing pipeline handles the medical imaging formats, including the compressed ones.',
+            'The fun part is the marching-cubes path from image slices to a mesh rendered through OpenGL.'
         ],
         links: [
             { href: 'https://github.com/peixiaotan1/MedicalImageViewer' }
@@ -137,29 +137,28 @@ export const paperData = [
 
 export const engineeringFocus = [
     {
-        title: 'AI tooling & agent workflows',
-        description: 'Tool calling, structured output validation, evals, and evidence-backed developer workflows.'
+        title: 'Production web platforms',
+        description: 'Next.js and TypeScript apps with server-side validation, bilingual content, admin tooling, and the boring parts that keep them running.'
     },
     {
-        title: 'Full-stack systems',
-        description: 'React and Next.js interfaces connected to backend APIs, auth, streaming routes, and deployment checks.'
+        title: 'Backend reliability & data',
+        description: 'PostgreSQL schema design, transactions, transactional outboxes, concurrent job claims, retries, and recovery paths.'
+    },
+    {
+        title: 'Cloud infrastructure',
+        description: 'AWS Lambda containers, Terraform-provisioned environments, keyless GitHub Actions OIDC deploys, and object storage with presigned uploads.'
     },
     {
         title: 'C/C++ systems programming',
-        description: 'Process control, POSIX APIs, async networking, desktop rendering, and cross-platform build pipelines.'
-    },
-    {
-        title: 'Async/runtime reliability',
-        description: 'Non-blocking orchestration, real-time synchronization, deterministic checks, and production health paths.'
+        description: 'Process control, POSIX APIs, concurrency and async I/O, desktop rendering, and cross-platform build pipelines.'
     }
 ];
 
 export const skillGroups = [
-    { title: 'Languages', items: ['TypeScript', 'JavaScript', 'Python', 'C', 'C++', 'C#', 'SQL'] },
-    { title: 'AI & Developer Tools', items: ['AI SDK', 'OpenAI-compatible APIs', 'Tool Calling', 'Prompt Design', 'Structured Output Validation', 'Evals', 'Octokit', 'Zod'] },
-    { title: 'Web/API', items: ['React', 'Next.js', 'Node.js', 'Flask', 'REST APIs', 'OAuth', 'NextAuth'] },
-    { title: 'Systems', items: ['Linux', 'POSIX APIs', 'Boost.Asio', 'Qt6', 'OpenGL', 'DCMTK', 'CMake'] },
-    { title: 'Infrastructure/Data', items: ['Docker', 'Render', 'GitHub Actions', 'PostgreSQL', 'MySQL', 'Microsoft Azure'] }
+    { title: 'Languages', items: ['Python', 'C++', 'C', 'TypeScript', 'JavaScript', 'SQL'] },
+    { title: 'Backend & Data', items: ['Flask', 'Node.js', 'Next.js', 'React', 'PostgreSQL', 'MySQL', 'Redis', 'REST APIs', 'Schema Design', 'Transactions'] },
+    { title: 'Cloud & Infrastructure', items: ['AWS Lambda', 'Docker', 'Terraform', 'GitHub Actions', 'Cloudflare R2', 'Vercel'] },
+    { title: 'Systems & Tools', items: ['Linux/POSIX', 'Concurrency', 'Async I/O', 'Git', 'CMake', 'Qt6', 'OpenGL'] }
 ];
 
 export const toolsData = [

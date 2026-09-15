@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "Xiaopei Tan",
-  description: "Project archive for AI tooling, systems software, and full-stack infrastructure.",
+  description: "Project archive for full-stack web platforms, backend systems, and cloud infrastructure.",
 };
 
 export default function RootLayout({ children }) {
