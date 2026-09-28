@@ -22,7 +22,7 @@ const LabPortfolio = dynamic(() => import("./LabPortfolio"), {
 });
 
 const primaryLinks = [
-  { label: "Email", text: "peixiaotan1@icloud.com", href: "mailto:peixiaotan1@icloud.com" },
+  { label: "Email", text: "peixiaotan@gmail.com", href: "mailto:peixiaotan@gmail.com" },
   { label: "GitHub", text: "https://github.com/peixiaotan1", href: "https://github.com/peixiaotan1" },
   { label: "LinkedIn", text: "https://www.linkedin.com/in/xiaopei-tan/", href: "https://www.linkedin.com/in/xiaopei-tan/" },
 ];
