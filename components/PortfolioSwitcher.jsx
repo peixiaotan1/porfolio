@@ -3,11 +3,14 @@
 import { useCallback, useState } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
+import Link from "next/link";
 import FighterJetCanvas from "./FighterJetCanvas";
 import {
+  aboutMe,
   assets,
   engineeringFocus,
   paperData,
+  profileIntro,
   skillGroups,
   workData,
 } from "@/assets/assets";
@@ -51,8 +54,9 @@ function ClassicPortfolio({ onSwitch }) {
         </div>
 
         <ul>
-          <li>Computer Science, University of Tennessee, Knoxville. B.S. December 2026.</li>
-          <li>I build and ship full-stack web platforms, backend plumbing, and C/C++ systems things.</li>
+          {profileIntro.map((line) => (
+            <li key={line}>{line}</li>
+          ))}
           {primaryLinks.map((link) => (
             <li key={link.href}>
               {link.label}: <a href={link.href}>{link.text}</a>
@@ -63,14 +67,19 @@ function ClassicPortfolio({ onSwitch }) {
 
       <hr />
 
-      <section id="technical-interests">
-        <h2>Technical Interests</h2>
-        <ul>
-          {engineeringFocus.map((item) => (
-            <li key={item.title}>
-              <strong>{item.title}:</strong> {item.description}
-            </li>
-          ))}
+      <section id="about-me">
+        <h2>About Me</h2>
+        <p>{aboutMe}</p>
+      </section>
+
+      <hr />
+
+      <section id="others">
+        <h2>Others</h2>
+        <p>Photos and videos from my outdoor trips.</p>
+        <ul className="travel-links">
+          <li><Link href="/travel/yubeng">Yubeng Village, Diqing (2024)</Link></li>
+          <li><Link href="/travel/siguniang">Mount Siguniang Climb (2023)</Link></li>
         </ul>
       </section>
 
@@ -78,25 +87,19 @@ function ClassicPortfolio({ onSwitch }) {
 
       <section id="projects">
         <h2>Projects</h2>
-        <ul>
-          {workData.map((project) => (
-            <li className="project" key={project.title}>
-              <strong>{project.title}</strong>. {project.description}
-              <br />
-              Technologies: {project.tech.join(", ")}.
-              <ul>
-                {project.links.map((link) => (
-                  <li key={link.href}>
-                    <a href={link.href}>{link.href}</a>
-                  </li>
-                ))}
-                {project.highlights.map((highlight) => (
-                  <li key={highlight}>{highlight}</li>
-                ))}
-              </ul>
-            </li>
-          ))}
-        </ul>
+        {workData.map((project) => (
+          <article className="project" key={project.title}>
+            <h3>{project.title}</h3>
+            <ul className="project-highlights">
+              {project.summary.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+            {project.links.map((link) => (
+              <p key={link.href}><a href={link.href}>{link.label}</a></p>
+            ))}
+          </article>
+        ))}
       </section>
 
       <hr />
@@ -121,22 +124,8 @@ function ClassicPortfolio({ onSwitch }) {
 
       <hr />
 
-      <section id="skills">
-        <h2>Skills</h2>
-        <dl>
-          {skillGroups.map((group) => (
-            <div key={group.title}>
-              <dt>{group.title}</dt>
-              <dd>{group.items.join(", ")}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
-
-      <hr />
-
       <footer>
-        <p>Last updated: September 2026.</p>
+        <p>Last updated: <time dateTime="2026-12">December 2026</time>.</p>
       </footer>
     </main>
   );
