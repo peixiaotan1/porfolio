@@ -7,7 +7,7 @@ export const profileIntro = [
     "I've taken courses in programming and operating systems."
 ];
 
-export const aboutMe = 'Interest in computers and programming, and enjoy working on small projects. Still in the process of learning, I am eager to find an opportunity to join a team where I can learn and grow alongside others.';
+export const aboutMe = 'Interest in computers and programming, and enjoy working on projects. Still in the process of learning, love to find an opportunity to join a team where I can learn and grow alongside others.';
 
 export const workData = [
     {
