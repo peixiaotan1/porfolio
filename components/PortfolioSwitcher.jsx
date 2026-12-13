@@ -1,28 +1,15 @@
 'use client'
 
-import { useCallback, useState } from "react";
-import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
 import FighterJetCanvas from "./FighterJetCanvas";
 import {
   aboutMe,
   assets,
-  engineeringFocus,
   paperData,
   profileIntro,
-  skillGroups,
   workData,
 } from "@/assets/assets";
-
-const LabPortfolio = dynamic(() => import("./LabPortfolio"), {
-  ssr: false,
-  loading: () => (
-    <main className="lab-page lab-loading">
-      <p>building the other page...</p>
-    </main>
-  ),
-});
 
 const primaryLinks = [
   { label: "Email", text: "peixiaotan@gmail.com", href: "mailto:peixiaotan@gmail.com" },
@@ -30,7 +17,7 @@ const primaryLinks = [
   { label: "LinkedIn", text: "https://www.linkedin.com/in/xiaopei-tan/", href: "https://www.linkedin.com/in/xiaopei-tan/" },
 ];
 
-function ClassicPortfolio({ onSwitch }) {
+export default function PortfolioSwitcher() {
   return (
     <main className="page">
       <header className="masthead">
@@ -49,7 +36,7 @@ function ClassicPortfolio({ onSwitch }) {
           </div>
 
           <div className="classic-switch-slot">
-            <FighterJetCanvas onActivate={onSwitch} />
+            <FighterJetCanvas onActivate={() => window.location.assign("/black-hole/index.html")} />
           </div>
         </div>
 
@@ -129,35 +116,4 @@ function ClassicPortfolio({ onSwitch }) {
       </footer>
     </main>
   );
-}
-
-export default function PortfolioSwitcher() {
-  const [mode, setMode] = useState("classic");
-
-  const switchMode = useCallback((nextMode) => {
-    const run = () => setMode(nextMode);
-
-    if (typeof document !== "undefined" && document.startViewTransition) {
-      document.startViewTransition(run);
-      return;
-    }
-
-    run();
-  }, []);
-
-  if (mode === "lab") {
-    return (
-      <LabPortfolio
-        assets={assets}
-        engineeringFocus={engineeringFocus}
-        paperData={paperData}
-        primaryLinks={primaryLinks}
-        skillGroups={skillGroups}
-        workData={workData}
-        onBack={() => switchMode("classic")}
-      />
-    );
-  }
-
-  return <ClassicPortfolio onSwitch={() => switchMode("lab")} />;
 }

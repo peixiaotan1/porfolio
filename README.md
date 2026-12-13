@@ -1,6 +1,6 @@
 # Xiaopei Tan's Portfolio
 
-A Next.js portfolio with a plain HTML view, an interactive Three.js Lab, and travel albums.
+A Next.js portfolio with travel albums and a standalone Canvas 2D black hole animation.
 
 ## Getting Started
 

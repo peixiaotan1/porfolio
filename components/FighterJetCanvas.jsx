@@ -307,8 +307,8 @@ export default function FighterJetCanvas({ onActivate }) {
       className="fighter-canvas"
       role="button"
       tabIndex={0}
-      aria-label="Open the new visual page"
-      title="new page"
+      aria-label="Open the black hole animation"
+      title="Black Hole"
       onClick={onActivate}
       onKeyDown={handleKeyDown}
     />
