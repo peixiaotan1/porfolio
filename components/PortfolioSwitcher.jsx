@@ -78,9 +78,15 @@ export default function PortfolioSwitcher() {
           <article className="project" key={project.title}>
             <h3>{project.title}</h3>
             <ul className="project-highlights">
-              {project.summary.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
+              {project.summary.map((point) =>
+                typeof point === "string" ? (
+                  <li key={point}>{point}</li>
+                ) : (
+                  <li key={point.text}>
+                    {point.text} <a href={point.link.href}>{point.link.label}</a>.
+                  </li>
+                )
+              )}
             </ul>
             {project.links.map((link) => (
               <p key={link.href}><a href={link.href}>{link.label}</a></p>

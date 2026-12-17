@@ -31,12 +31,17 @@ export const workData = [
         ]
     },
     {
-        title: 'Unix Shell Implementation',
+        title: 'Jgraph Maze Generator',
         summary: [
-            'Wrote a small Unix shell in C to learn how processes work.',
-            'It can run commands in the background and supports pipes and redirection.'
+            {
+                text: "Wrote a C++ program that generates random mazes and draws them with Dr. Plank's",
+                link: { label: 'Jgraph', href: 'https://web.eecs.utk.edu/~jplank/plank/jgraph/jgraph.html' }
+            },
+            'You can add -solution to see the shortest path in red.'
         ],
-        links: []
+        links: [
+            { label: 'Source code', href: 'https://github.com/peixiaotan1/Jgraph_Maze_Generator' }
+        ]
     },
     {
         title: 'Cross-Platform Medical Image Viewer',
