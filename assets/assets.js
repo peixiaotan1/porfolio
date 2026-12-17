@@ -44,6 +44,29 @@ export const workData = [
         ]
     },
     {
+        title: 'Disk-Based B-Tree',
+        summary: [
+            'Wrote a B-tree in C that looks up records one disk sector at a time.',
+            {
+                text: 'Dr. Plank says I can put this one on my resume.',
+                link: { label: 'I have it in writing', href: 'https://web.eecs.utk.edu/~jplank/plank/papers/CCSC-2015.pdf' }
+            }
+        ],
+        links: [
+            { label: 'Source code', href: '/source/btree' }
+        ]
+    },
+    {
+        title: 'Floyd-Warshall with SIMD',
+        summary: [
+            'Wrote two versions of Floyd-Warshall in C++ to check reachability and find the widest paths in a graph.',
+            'I used SSE2 to update 128 reachability bits or 16 path capacities at a time.'
+        ],
+        links: [
+            { label: 'Source code', href: '/source/lab5' }
+        ]
+    },
+    {
         title: 'Cross-Platform Medical Image Viewer',
         summary: [
             'Built a desktop app for viewing DICOM medical images.',

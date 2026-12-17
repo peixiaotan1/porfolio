@@ -1,0 +1,36 @@
+.source-listing {
+  overflow-wrap: anywhere;
+}
+
+.source-listing ul {
+  list-style: disc;
+  padding-left: 1.4em;
+}
+
+.source-listing section {
+  margin-top: 1.3rem;
+}
+
+.source-listing header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.45rem;
+  background: white;
+  border-block: 1px solid #aaa;
+}
+
+.source-listing h2 {
+  margin: 0;
+  font: bold 1rem/1.4 monospace;
+}
+
+.source-listing pre code.hljs {
+  padding: 0;
+  white-space: pre-wrap;
+  tab-size: 4;
+  font: 0.9rem/1.55 ui-monospace, Menlo, Consolas, monospace;
+}
