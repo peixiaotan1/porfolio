@@ -45,10 +45,11 @@ export const workData = [
     },
     {
         title: 'Disk-Based B-Tree',
+        titleHref: 'https://web.eecs.utk.edu/courses/spring2026/cosc494-594apa/labs/Lab-3-B-Tree/',
         summary: [
             'Wrote a B-tree in C that looks up records one disk sector at a time.',
             {
-                text: 'Dr. Plank says I can put this one on my resume.',
+                text: 'I can definitely put this one on my resume.',
                 link: { label: 'I have it in writing', href: 'https://web.eecs.utk.edu/~jplank/plank/papers/CCSC-2015.pdf' }
             }
         ],

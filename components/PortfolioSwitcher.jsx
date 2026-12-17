@@ -76,7 +76,9 @@ export default function PortfolioSwitcher() {
         <h2>Projects</h2>
         {workData.map((project) => (
           <article className="project" key={project.title}>
-            <h3>{project.title}</h3>
+            <h3>
+              {project.titleHref ? <a href={project.titleHref}>{project.title}</a> : project.title}
+            </h3>
             <ul className="project-highlights">
               {project.summary.map((point) =>
                 typeof point === "string" ? (
