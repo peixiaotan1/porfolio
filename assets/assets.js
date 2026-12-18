@@ -32,6 +32,7 @@ export const workData = [
     },
     {
         title: 'Jgraph Maze Generator',
+        titleHref: '/maze',
         summary: [
             {
                 text: "Wrote a C++ program that generates random mazes and draws them with Dr. Plank's",
