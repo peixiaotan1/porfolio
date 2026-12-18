@@ -7,6 +7,17 @@
   white-space: nowrap;
 }
 
+.usage dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 1ch;
+  margin: 0;
+}
+
+.usage dd {
+  margin: 0;
+}
+
 .terminal {
   min-height: 18rem;
   margin-bottom: 1rem;

@@ -16,10 +16,16 @@ export default function MazePage() {
       <h1>{project.title}</h1>
       <div className={styles.usage}>
         <p>./maze &lt;width&gt; &lt;height&gt; [seed] <span>[-solution]</span> <span>[-d | -d2]</span></p>
-        <div>[seed]: int, optional</div>
-        <div>[-solution]: optional. Show the shortest path.</div>
-        <div>[-d]: optional. Download as PDF.</div>
-        <div>[-d2]: optional. Download the maze and solution as a two-page PDF.</div>
+        <dl>
+          <dt>[seed]:</dt>
+          <dd>int, optional</dd>
+          <dt>[-solution]:</dt>
+          <dd>optional. Show the shortest path.</dd>
+          <dt>[-d]:</dt>
+          <dd>optional. Download as PDF.</dd>
+          <dt>[-d2]:</dt>
+          <dd>optional. Download the maze and solution as a two-page PDF.</dd>
+        </dl>
       </div>
       <MazeTerminal />
       <p><a href={project.links[0].href}>{project.links[0].label}</a></p>
